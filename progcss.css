@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Simple Addition</title>
+<style>
+  body { font-family: Arial; padding: 20px; }
+  input, button { font-size: 16px; margin: 5px; }
+</style>
+</head>
+<body>
+  <input id="num1" type="number" placeholder="Number 1" />
+  <input id="num2" type="number" placeholder="Number 2" />
+  <button onclick="add()">Add</button>
+  <p>Result: <span id="result">0</span></p>
+
+  <script>
+    function add() {
+      const n1 = Number(document.getElementById('num1').value);
+      const n2 = Number(document.getElementById('num2').value);
+      document.getElementById('result').textContent = n1 + n2;
+    }
+  </script>
+</body>
+</html>
